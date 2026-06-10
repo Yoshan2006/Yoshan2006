@@ -12,4 +12,4 @@ While I thrive in full-stack engineering, my ultimate goal is to pursue a PhD in
 * **Databases:** MySQL, PDO
 * **Tools & APIs:** JavaFX, Leaflet.js, REST APIs (OpenWeather, OSRM)
 
-📫 **Let's Connect:** [LinkedIn Profile](https.linkedin.com/in/mihiranga-yoshan-ponaduwa)
+📫 **Let's Connect:** [LinkedIn Profile](https://www.linkedin.com/in/mihiranga-yoshan-ponaduwa)
